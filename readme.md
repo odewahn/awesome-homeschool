@@ -22,6 +22,8 @@ Depending on the age and independence of the kid, working in 25 minute focused i
 
 ## Resources
 
+- [Yearbound free tools](https://yearbound.org/free-tools) - Free homeschool transcript maker, GPA calculator, attendance sheet, schedule template and letter of intent maker. They run in the browser with no sign-up, and the code is [open source](https://github.com/Year-bound).
+
 - [Common Sense Media](https://www.commonsense.org/education/top-picks/great-videos-and-movies-for-your-classroom) -- a great list where you can pick and choose based on your kids’ age and interests
 - [Khan Academy](https://www.khanacademy.org/) – particularly great for math (any level) and science
 - [PBS Learning Media](https://ca.pbslearningmedia.org/) – great website with a range of materials, searchable by age and discipline. (Our boys LOVE the Crash Course History series with John Green, but there is just ton available here.)
