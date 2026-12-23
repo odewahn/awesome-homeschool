@@ -28,6 +28,7 @@ Depending on the age and independence of the kid, working in 25 minute focused i
 - [Typing Club](https://www.typingclub.com/) – well, that’s good for typing!
 - [KidNuz](https://www.kidnuz.org/) – a kid-friendly news website that is a great way to start off the day
 - [Scholastic](https://classroommagazines.scholastic.com/support/learnathome.html) -recently announced “learn at home” program for all grades in response to the pandemic.
+- [DrawMini Drawing Worksheets](https://drawmini.com/worksheets/) - Free step by step drawing worksheets to print at home, with a QR code to draw the same picture in a browser Paint style editor, no account needed.
 
 ## Learning a new language
 
