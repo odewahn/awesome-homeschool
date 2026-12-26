@@ -28,6 +28,7 @@ Depending on the age and independence of the kid, working in 25 minute focused i
 - [Typing Club](https://www.typingclub.com/) – well, that’s good for typing!
 - [KidNuz](https://www.kidnuz.org/) – a kid-friendly news website that is a great way to start off the day
 - [Scholastic](https://classroommagazines.scholastic.com/support/learnathome.html) -recently announced “learn at home” program for all grades in response to the pandemic.
+- [MazePDF](https://mazepdf.com/easy-maze-for-kids/) – free browser-based 300 DPI printable maze worksheet generator (square, hex, circle, and themed kids mazes with answer keys, no signup required)
 
 ## Learning a new language
 
